@@ -14,5 +14,8 @@ SIM7500X Module 4G Wireless Solutions | SIMCom Wireless Solutions Co.,Ltd.
   
 SIM7500のGPSを利用する  
 [https://qiita.com/miminashi/items/ce2727f2a7cbeb8ee3cf](https://qiita.com/miminashi/items/ce2727f2a7cbeb8ee3cf)  
+  
+Timothy Woo氏のgithub  
+[https://github.com/botletics/SIM7500-LTE-Shield](https://github.com/botletics/SIM7500-LTE-Shield)  
 
 
