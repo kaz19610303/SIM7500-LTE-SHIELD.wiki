@@ -7,5 +7,12 @@ SIMCom Wireless Solutions - Wireless Modules and Solutions Supplier
 [https://www.simcom.com/](https://www.simcom.com/)  
   
 SIM7500X Module 4G Wireless Solutions | SIMCom Wireless Solutions Co.,Ltd.  
-[https://www.simcom.com/product/SIM7500X.html](https://www.simcom.com/product/SIM7500X.html)
+[https://www.simcom.com/product/SIM7500X.html](https://www.simcom.com/product/SIM7500X.html)  
+  
+  
+**参考になるページLink**  
+  
+SIM7500のGPSを利用する  
+[https://qiita.com/miminashi/items/ce2727f2a7cbeb8ee3cf](https://qiita.com/miminashi/items/ce2727f2a7cbeb8ee3cf)  
+
 
