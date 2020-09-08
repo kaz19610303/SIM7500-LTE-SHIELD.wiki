@@ -18,4 +18,5 @@ SIM7500のGPSを利用する
 Timothy Woo氏のgithub  
 [https://github.com/botletics/SIM7500-LTE-Shield](https://github.com/botletics/SIM7500-LTE-Shield)  
 
-
+Timothy Woo氏のgithub(SIM7000向けですがサンプルコードはSIM7500でも動きます)    
+[https://github.com/botletics/SIM7000-LTE-Shield](https://github.com/botletics/SIM7000-LTE-Shield)
